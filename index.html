@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+        
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        header {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+        }
+        
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        h2 {
+            font-size: 2rem;
+            margin: 2rem 0 1rem;
+            color: #333;
+        }
+        
+        .hero {
+            text-align: center;
+            margin-bottom: 3rem;
+        }
+        
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #ddd;
+            margin: 0 auto 2rem;
+        }
+        
+        .section {
+            background-color: white;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+        
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+        
+        .project {
+            border: 1px solid #eee;
+            border-radius: 6px;
+            overflow: hidden;
+            transition: transform 0.3s ease;
+        }
+        
+        .project:hover {
+            transform: translateY(-5px);
+        }
+        
+        .project img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+        }
+        
+        .project-info {
+            padding: 1rem;
+        }
+        
+        .project-info h3 {
+            margin-bottom: 0.5rem;
+            color: #333;
+        }
+        
+        .project-info p {
+            margin-bottom: 1rem;
+            color: #666;
+        }
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+        }
+        
+        .contact-info a {
+            color: #333;
+            text-decoration: none;
+            padding: 0.5rem 0;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .contact-info a:hover {
+            color: #666;
+            border-bottom-color: #333;
+        }
+        
+        footer {
+            text-align: center;
+            padding: 2rem 0;
+            background-color: #333;
+            color: white;
+        }
+        
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2rem;
+            }
+            
+            h2 {
+                font-size: 1.8rem;
+            }
+            
+            .container {
+                padding: 1rem;
+            }
+            
+            .profile-img {
+                width: 120px;
+                height: 120px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>veer biswas</h1>
+            <p>inspired Web Developer & Designer</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <section class="hero">
+            <img src="https://via.placeholder.com/150" alt="Profile Picture" class="profile-img">
+            <p>Hello! I'm veer, a passionate web developer learning to create beautiful and functional websites. 
+               I love turning ideas into reality through code.</p>
+        </section>
+
+        <section class="section">
+            <h2>About Me</h2>
+            <p>I have over 5 years of work experience in pharmacy business feild and now i insperide to a data scientist who business problems by using coding , specializing in all the management stuff and handling sales. 
+               I enjoy solving complex problems and thrieve when working alone . When I'm not coding, you can find me traveling or reading science fiction novels.</p>
+        </section>
+
+        <section class="section">
+            <h2>Projects</h2>
+            <div class="projects">
+                <div class="project">
+                    <img src="https://via.placeholder.com/300x200" alt="Project 1">
+                    <div class="project-info">
+                        <h3>E-Commerce Website</h3>
+                        <p>A fully responsive online store built with HTML, CSS, and JavaScript.</p>
+                        <a href="#">View Project</a>
+                    </div>
+                </div>
+                
+                <div class="project">
+                    <img src="https://via.placeholder.com/300x200" alt="Project 2">
+                    <div class="project-info">
+                        <h3>inventory management web app.</h3>
+                        <p>A inventory management app that helps users organize your inventory tasks efficiently.</p>
+                        <a href="#">View Project</a>
+                    </div>
+                </div>
+                
+                <div class="project">
+                    <img src="https://via.placeholder.com/300x200" alt="Project 3">
+                    <div class="project-info">
+                        <h3>Portfolio Website</h3>
+                        <p>A sleek portfolio site showcasing my work and skills as a new developer.</p>
+                        <a href="#">View Project</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        
+
+        <section class="section">
+            <h2>Contact Me</h2>
+            <div class="contact-info">
+                <a href="mailto:biswasveer3@gmail.com">biswasveer3@gmail.com</a>
+                <a href="tel:+1234567890">+91 9166792468</a>
+                <a href="https://www.instagram.com/veer_biswas_33/" target="_blank">Instagram</a>
+                <a href="https://github.com/veer-cell/desktop-tutorial" target="_blank">GitHub</a>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <div class="container">
+        </div>
+    </footer>
+</body>
+</html>
